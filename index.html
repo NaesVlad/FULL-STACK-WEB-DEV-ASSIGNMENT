@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ZRA PAYE Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="blue-bar">
+  <div class="menu-icon">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</div>
+
+<div class="main">
+
+  <div class="title-box">Paye Calculator</div>
+
+  <div class="form-box">
+    <label>Basic Pay</label>
+    <input type="number" id="salary" placeholder="Enter Salary">
+
+    <label>Allowances</label>
+    <input type="number" id="allowances" placeholder="Enter allowances">
+
+    <label>Statutory Contribution</label>
+    <input type="number" id="deductions" placeholder="Enter contributions">
+
+    <div class="btns">
+      <button class="calc" onclick="calculatePAYE()">Calculate</button>
+      <button class="clear" onclick="resetForm()">Clear</button>
+    </div>
+  </div>
+
+  <div class="title-box">Net Salary</div>
+
+  <div class="result-box">
+    <div class="row">Gross Salary <span id="gross">K0</span></div>
+    <div class="row">PAYE <span id="paye">K0</span></div>
+    <div class="row">Net Salary <span id="net">K0</span></div>
+  </div>
+
+  <div class="title-box">PAYE TAX COMPUTATION BANDS</div>
+
+  <table>
+  <tr>
+    <th>Tax Bands</th>
+    <th>Chargeable Income</th>
+    <th>Tax Rate</th>
+    <th>Tax Due</th>
+  </tr>
+
+  <tr>
+    <td>First K5,100.00</td>
+    <td id="band1">0</td>
+    <td>0%</td>
+    <td id="tax1">0</td>
+  </tr>
+
+  <tr>
+    <td>Next K5,100.01 but not exceeding K7,100.00 @ 20%</td>
+    <td id="band2">0</td>
+    <td>20%</td>
+    <td id="tax2">0</td>
+  </tr>
+
+  <tr>
+    <td>Next K7,100.01 but not exceeding K9,200.00 @ 30%</td>
+    <td id="band3">0</td>
+    <td>30%</td>
+    <td id="tax3">0</td>
+  </tr>
+
+  <tr>
+    <td>K9,200.01 and Above @ 37.5%</td>
+    <td id="band4">0</td>
+    <td>37.5%</td>
+    <td id="tax4">0</td>
+  </tr>
+</table>
+
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
